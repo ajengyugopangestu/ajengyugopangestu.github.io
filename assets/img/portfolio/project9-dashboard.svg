@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101c2c"/><stop offset="1" stop-color="#26394b"/></linearGradient><linearGradient id="orange"><stop stop-color="#f28a24"/><stop offset="1" stop-color="#ffb45e"/></linearGradient></defs>
+<rect width="1440" height="900" fill="url(#bg)"/><rect x="70" y="65" width="1300" height="770" rx="24" fill="#f4f6f9"/>
+<rect x="70" y="65" width="255" height="770" rx="24" fill="#172b42"/><rect x="300" y="65" width="25" height="770" fill="#172b42"/>
+<text x="112" y="125" fill="#fff" font-family="Arial" font-size="28" font-weight="700">PeopleDesk</text><text x="112" y="155" fill="#9fb0c3" font-family="Arial" font-size="13" letter-spacing="2">HUMAN RESOURCES</text>
+<rect x="95" y="205" width="205" height="48" rx="9" fill="#f28a24"/><text x="132" y="236" fill="#fff" font-family="Arial" font-size="17" font-weight="700">Dashboard</text>
+<g fill="#d2dbe5" font-family="Arial" font-size="16"><text x="132" y="300">Employees</text><text x="132" y="360">Attendance</text><text x="132" y="420">Leave Requests</text><text x="132" y="480">Reports</text><text x="132" y="540">Settings</text></g>
+<g fill="#f28a24"><circle cx="112" cy="293" r="6"/><circle cx="112" cy="353" r="6"/><circle cx="112" cy="413" r="6"/><circle cx="112" cy="473" r="6"/><circle cx="112" cy="533" r="6"/></g>
+<text x="375" y="135" fill="#172b42" font-family="Arial" font-size="34" font-weight="700">HR Dashboard</text><text x="375" y="170" fill="#718096" font-family="Arial" font-size="17">Employee information at a glance</text>
+<g><rect x="375" y="215" width="220" height="135" rx="14" fill="#fff"/><rect x="615" y="215" width="220" height="135" rx="14" fill="#fff"/><rect x="855" y="215" width="220" height="135" rx="14" fill="#fff"/><rect x="1095" y="215" width="220" height="135" rx="14" fill="#fff"/>
+<g fill="#718096" font-family="Arial" font-size="16"><text x="400" y="255">Total Employees</text><text x="640" y="255">Active Staff</text><text x="880" y="255">Departments</text><text x="1120" y="255">Pending Requests</text></g>
+<g fill="#172b42" font-family="Arial" font-size="38" font-weight="700"><text x="400" y="315">128</text><text x="640" y="315">116</text><text x="880" y="315">08</text><text x="1120" y="315">05</text></g></g>
+<rect x="375" y="380" width="940" height="390" rx="14" fill="#fff"/><text x="405" y="430" fill="#172b42" font-family="Arial" font-size="23" font-weight="700">Employee Directory</text><text x="405" y="470" fill="#718096" font-family="Arial" font-size="15">A centralized view of employee records</text>
+<rect x="405" y="500" width="875" height="48" rx="7" fill="#edf1f5"/><g fill="#617084" font-family="Arial" font-size="14" font-weight="700"><text x="430" y="530">EMPLOYEE</text><text x="700" y="530">DEPARTMENT</text><text x="925" y="530">POSITION</text><text x="1150" y="530">STATUS</text></g>
+<g stroke="#e6ebf0"><path d="M405 610H1280M405 680H1280M405 750H1280"/></g>
+<g fill="#26384b" font-family="Arial" font-size="16"><text x="430" y="585">Alex Morgan</text><text x="700" y="585">Engineering</text><text x="925" y="585">Engineer</text><text x="1150" y="585">Active</text><text x="430" y="655">Sarah Johnson</text><text x="700" y="655">Human Resources</text><text x="925" y="655">HR Officer</text><text x="1150" y="655">Active</text><text x="430" y="725">Daniel Lee</text><text x="700" y="725">Operations</text><text x="925" y="725">Supervisor</text><text x="1150" y="725">Active</text></g>
+<g fill="#2c9b70"><circle cx="1160" cy="580" r="5"/><circle cx="1160" cy="650" r="5"/><circle cx="1160" cy="720" r="5"/></g>
+</svg>
