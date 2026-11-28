@@ -38,3 +38,41 @@
 .project-footer a{color:var(--cyan)}
 @media(max-width:900px){.project-layout{grid-template-columns:1fr}.project-info-panel{position:static}.project-description{grid-column:auto}.project-gallery .swiper-slide{height:360px}}
 @media(max-width:600px){.project-hero{padding:55px 0 32px}.project-content{padding:32px 0 65px}.project-gallery .swiper-slide{height:260px}.project-description{padding:23px 20px}.project-footer .section-wrap{flex-direction:column}.project-bottom-nav{align-items:flex-start;flex-direction:column}}
+
+
+/* Mobile refinements for project detail pages */
+@media(max-width:680px){
+  .project-hero{padding:48px 0 30px}
+  .project-back{font-size:9px;margin-bottom:24px;min-height:38px}
+  .project-number{font-size:8px;letter-spacing:1px;line-height:1.8}
+  .project-hero h1{font-size:clamp(30px,8.5vw,42px);line-height:1.16;letter-spacing:-1.5px;margin-bottom:13px;overflow-wrap:anywhere}
+  .project-hero .project-intro{font-size:13px;line-height:1.75}
+  .project-content{padding:30px 0 62px}
+  .project-layout{grid-template-columns:minmax(0,1fr);gap:20px}
+  .project-gallery{width:100%;min-width:0}
+  .project-gallery .swiper{border-radius:7px}
+  .project-gallery .swiper-slide{height:clamp(210px,62vw,330px);padding:6px}
+  .project-gallery .swiper-slide img{object-fit:contain}
+  .project-gallery .swiper-pagination{padding:12px 0}
+  .project-info-panel{position:static;padding:20px}
+  .project-info-panel .section-kicker{font-size:8px;margin-bottom:12px}
+  .project-info-panel h2{font-size:18px;margin-bottom:12px}
+  .project-fact{padding:12px 0}
+  .project-fact dt{font-size:8px}
+  .project-fact dd{font-size:11px;line-height:1.7}
+  .project-description{grid-column:auto;margin-top:0;padding:22px 19px}
+  .project-description .section-kicker{font-size:8px}
+  .project-description h2{font-size:22px}
+  .project-description p{font-size:12px;line-height:1.85}
+  .project-bottom-nav{align-items:flex-start;flex-direction:column;gap:12px}
+  .project-bottom-nav a{font-size:12px;min-height:36px;display:flex;align-items:center}
+  .project-bottom-nav span{font-size:8px}
+  .project-footer{padding:20px 0;font-size:8px}
+  .project-footer .section-wrap{flex-direction:column;gap:10px}
+  .project-footer a{font-size:8px}
+}
+@media(max-width:380px){
+  .project-hero h1{font-size:29px}
+  .project-gallery .swiper-slide{height:205px}
+  .project-info-panel,.project-description{padding:18px 16px}
+}
