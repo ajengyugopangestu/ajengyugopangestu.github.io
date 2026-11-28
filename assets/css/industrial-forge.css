@@ -106,7 +106,7 @@ body{background:#090f18;color:var(--text);background-image:linear-gradient(rgba(
 @media(max-width:760px){
  .menu-toggle{display:grid;place-items:center}
  .main-nav{display:none;position:absolute;top:81px;left:0;right:0;padding:18px 28px 22px;background:#0c141e;border-bottom:1px solid rgba(242,138,36,.3);align-items:stretch;gap:0}
- .main-nav.open{display:flex;flex-direction:column}
+ .main-nav.is-open{display:flex;flex-direction:column}
  .main-nav>a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.07)}
  .main-nav .nav-contact{margin-top:12px;text-align:center;border:0;padding:12px}
  .hero{padding-top:44px;min-height:auto}
