@@ -139,3 +139,20 @@
 @media(max-width:380px){
   .project-gallery .swiper-slide{height:235px;padding:8px}
 }
+
+
+/* Fix: preserve the full original frame in every project-detail slide */
+.project-gallery .project-slider .swiper-wrapper{align-items:stretch}
+.project-gallery .project-slider .swiper-slide{
+  box-sizing:border-box;
+  overflow:hidden;
+}
+.project-gallery .project-slider .swiper-slide img{
+  width:auto!important;
+  height:auto!important;
+  max-width:100%!important;
+  max-height:100%!important;
+  object-fit:contain!important;
+  object-position:center center!important;
+  flex:0 1 auto;
+}
