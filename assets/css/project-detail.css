@@ -156,3 +156,31 @@
   object-position:center center!important;
   flex:0 1 auto;
 }
+
+/* Global image framing fix — applies to every project detail page (01–08) */
+.project-gallery .project-slider,
+.project-gallery .project-slider .swiper-wrapper,
+.project-gallery .project-slider .swiper-slide{
+  min-width:0;
+}
+.project-gallery .project-slider .swiper-slide{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  padding:clamp(10px,2vw,22px)!important;
+  overflow:hidden;
+  box-sizing:border-box;
+}
+.project-gallery .project-slider .swiper-slide img{
+  display:block;
+  width:auto!important;
+  height:auto!important;
+  max-width:100%!important;
+  max-height:100%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  margin:auto;
+}
+@media(max-width:680px){
+  .project-gallery .project-slider .swiper-slide{padding:8px!important}
+}
